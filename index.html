@@ -160,17 +160,11 @@ form.quote h3{grid-column:1/-1;font-size:1.8rem;font-weight:700}
 @media (max-width:520px){form.quote{grid-template-columns:1fr;padding:20px}}
 
 .partners{border-top:1px solid var(--line)}
-.p-grid{display:grid;grid-template-columns:repeat(3,1fr);grid-auto-rows:230px;gap:12px}
-.p-item{position:relative;margin:0;overflow:hidden;border-radius:4px;background:var(--line);min-width:0}
-.p-item img{width:100%;height:100%;object-fit:cover;object-position:center 35%;display:block;transition:transform .5s ease}
-.p-item:hover img{transform:scale(1.04)}
-.p-item figcaption{position:absolute;left:0;right:0;bottom:0;padding:28px 16px 14px;color:#fff;font-size:.92rem;font-weight:500;background:linear-gradient(transparent,rgba(6,24,38,.82))}
-.p-item.big{grid-column:span 2;grid-row:span 2}
-.p-item.tall{grid-row:span 2}
-.p-item.wide{grid-column:span 2}
-.p-item.wide img{object-position:center 62%}
-.p-item.big figcaption{font-size:1.05rem}
-@media (max-width:760px){.p-grid{grid-template-columns:1fr;grid-auto-rows:260px}.p-item.big,.p-item.tall,.p-item.wide{grid-column:auto;grid-row:auto}.p-item.tall{grid-row:span 2}}
+.p-grid{columns:3 300px;column-gap:12px}
+.p-item{position:relative;margin:0 0 12px;overflow:hidden;border-radius:4px;background:var(--line);break-inside:avoid}
+.p-item img{width:100%;height:auto;display:block;transition:transform .5s ease}
+.p-item:hover img{transform:scale(1.03)}
+.p-item figcaption{position:absolute;left:0;right:0;bottom:0;padding:28px 14px 12px;color:#fff;font-size:.9rem;font-weight:500;background:linear-gradient(transparent,rgba(6,24,38,.85))}
 @media (prefers-reduced-motion:reduce){.p-item img{transition:none}}
 footer{background:var(--harbour);color:var(--harbour-ink);padding-block:36px;font-size:.88rem}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;align-items:center}
@@ -393,13 +387,23 @@ footer .mono{opacity:.7;font-size:.76rem;letter-spacing:.1em}
       <p>Nous rencontrons nos fournisseurs et partenaires sur place, en Turquie, pour vérifier la qualité des produits et sécuriser chaque commande de nos clients.</p>
     </div>
     <div class="p-grid">
-      <figure class="p-item big"><img src="partenaire-1.jpg" alt="Poignée de main entre CADIOR TRANSIT et un partenaire en Turquie" loading="lazy"><figcaption>Partenariat conclu en Turquie</figcaption></figure>
-      <figure class="p-item tall"><img src="partenaire-4.jpg" alt="Visite d'un laboratoire de contrôle qualité" loading="lazy"><figcaption>Contrôle qualité au laboratoire d'un fournisseur</figcaption></figure>
-      <figure class="p-item"><img src="partenaire-2.jpg" alt="Réunion de travail avec un partenaire" loading="lazy"><figcaption>Réunion de travail avec un fournisseur</figcaption></figure>
-      <figure class="p-item"><img src="partenaire-3.jpg" alt="Préparation d'une commande chez un partenaire" loading="lazy"><figcaption>Sélection des produits pour nos clients</figcaption></figure>
-      <figure class="p-item"><img src="partenaire-5.jpg" alt="Déjeuner d'affaires avec des partenaires" loading="lazy"><figcaption>Déjeuner d'affaires avec nos partenaires</figcaption></figure>
-      <figure class="p-item wide"><img src="partenaire-6.jpg" alt="Rencontre avec un fabricant de chaussures sur un salon professionnel" loading="lazy"><figcaption>Rencontre avec un fabricant de chaussures sur un salon professionnel</figcaption></figure>
-      <figure class="p-item"><img src="partenaire-7.jpg" alt="Participation à un forum d'affaires international" loading="lazy"><figcaption>Forum d'affaires international</figcaption></figure>
+      <figure class="p-item"><img src="partenaire-1.jpg" alt="Partenariat conclu en Turquie" loading="lazy"><figcaption>Partenariat conclu en Turquie</figcaption></figure>
+      <figure class="p-item"><img src="partenaire-8.jpg" alt="Rencontre avec des fournisseurs sur un salon professionnel" loading="lazy"><figcaption>Rencontre avec des fournisseurs sur un salon professionnel</figcaption></figure>
+      <figure class="p-item"><img src="partenaire-4.jpg" alt="Contrôle qualité au laboratoire d'un fournisseur" loading="lazy"><figcaption>Contrôle qualité au laboratoire d'un fournisseur</figcaption></figure>
+      <figure class="p-item"><img src="partenaire-9.jpg" alt="Échanges avec des exposants lors d'un forum d'affaires" loading="lazy"><figcaption>Échanges avec des exposants lors d'un forum d'affaires</figcaption></figure>
+      <figure class="p-item"><img src="partenaire-6.jpg" alt="Rencontre avec un fabricant de chaussures sur un salon professionnel" loading="lazy"><figcaption>Rencontre avec un fabricant de chaussures sur un salon professionnel</figcaption></figure>
+      <figure class="p-item"><img src="partenaire-10.jpg" alt="Rendez-vous d'affaires avec des entreprises turques" loading="lazy"><figcaption>Rendez-vous d'affaires avec des entreprises turques</figcaption></figure>
+      <figure class="p-item"><img src="partenaire-2.jpg" alt="Réunion de travail avec un fournisseur" loading="lazy"><figcaption>Réunion de travail avec un fournisseur</figcaption></figure>
+      <figure class="p-item"><img src="partenaire-11.jpg" alt="Discussion avec des partenaires lors d'un forum" loading="lazy"><figcaption>Discussion avec des partenaires lors d'un forum</figcaption></figure>
+      <figure class="p-item"><img src="partenaire-7.jpg" alt="Forum d'affaires international" loading="lazy"><figcaption>Forum d'affaires international</figcaption></figure>
+      <figure class="p-item"><img src="partenaire-12.jpg" alt="Étude d'un catalogue chez un fabricant de portes" loading="lazy"><figcaption>Étude d'un catalogue chez un fabricant de portes</figcaption></figure>
+      <figure class="p-item"><img src="partenaire-3.jpg" alt="Sélection des produits pour nos clients" loading="lazy"><figcaption>Sélection des produits pour nos clients</figcaption></figure>
+      <figure class="p-item"><img src="partenaire-13.jpg" alt="Visite du showroom d'un fabricant de meubles" loading="lazy"><figcaption>Visite du showroom d'un fabricant de meubles</figcaption></figure>
+      <figure class="p-item"><img src="partenaire-5.jpg" alt="Déjeuner d'affaires avec nos partenaires" loading="lazy"><figcaption>Déjeuner d'affaires avec nos partenaires</figcaption></figure>
+      <figure class="p-item"><img src="partenaire-14.jpg" alt="Visite chez un minotier partenaire" loading="lazy"><figcaption>Visite chez un minotier partenaire</figcaption></figure>
+      <figure class="p-item"><img src="partenaire-15.jpg" alt="Accord conclu au laboratoire d'un fournisseur" loading="lazy"><figcaption>Accord conclu au laboratoire d'un fournisseur</figcaption></figure>
+      <figure class="p-item"><img src="partenaire-16.jpg" alt="Réunion de travail dans les bureaux d'un fournisseur" loading="lazy"><figcaption>Réunion de travail dans les bureaux d'un fournisseur</figcaption></figure>
+      <figure class="p-item"><img src="partenaire-17.jpg" alt="Réunion dans les bureaux d'un partenaire" loading="lazy"><figcaption>Réunion dans les bureaux d'un partenaire</figcaption></figure>
     </div>
   </div>
 </section>
