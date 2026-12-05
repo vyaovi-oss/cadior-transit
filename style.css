@@ -210,10 +210,10 @@ nav.main a{padding-block:6px}
 .prod h3{font-size:1.45rem;font-weight:700}
 .prod ul{margin:0 0 6px;padding-left:18px;color:var(--muted);font-size:.93rem;flex:1}
 .prod .btn{align-self:start;font-size:.9rem;padding:9px 16px}
-.media-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;align-items:start}
+.media-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;align-items:start}
 .media{margin:0;background:var(--surface);border:1px solid var(--line);min-width:0}
 .media video,.media img{width:100%;display:block;background:#000}
-.media.tall video,.media.tall img{aspect-ratio:9/16;object-fit:cover}
+.media.tall video,.media.tall img{aspect-ratio:4/5;object-fit:cover}
 .media figcaption{padding:10px 12px;font-size:.88rem;color:var(--muted)}
 @media (max-width:900px){.media-grid{grid-template-columns:1fr 1fr}}
 
