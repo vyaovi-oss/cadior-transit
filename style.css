@@ -217,6 +217,6 @@ nav.main a{padding-block:6px}
 .media figcaption{padding:10px 12px;font-size:.88rem;color:var(--muted)}
 @media (max-width:900px){.media-grid{grid-template-columns:1fr 1fr}}
 
-.p-videos{display:grid;grid-template-columns:2fr 1fr;gap:12px;margin-bottom:24px}
-.p-videos video{width:100%;height:420px;object-fit:cover;display:block;background:#000}
+.p-videos{display:grid;grid-template-columns:1.3fr 0.7fr 1.3fr;gap:12px;margin-bottom:24px}
+.p-videos video{width:100%;height:380px;object-fit:cover;display:block;background:#000}
 @media (max-width:760px){.p-videos{grid-template-columns:1fr}.p-videos video{height:auto;max-height:70vh}}
