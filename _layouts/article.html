@@ -1,0 +1,38 @@
+---
+layout: default
+---
+{% assign c = site.data.coordonnees %}
+<section class="page-hero">
+  <div class="wrap">
+    <p class="eyebrow"><a href="/actualites" style="text-decoration:none">Actualités</a>{% if page.categorie %} · {{ page.categorie }}{% endif %}</p>
+    <h1 class="article-title">{{ page.title }}</h1>
+    <p class="lead">{{ page.date | date: "%-d" }} {% assign m = page.date | date: '%-m' | plus: 0 %}{% case m %}{% when 1 %}janvier{% when 2 %}février{% when 3 %}mars{% when 4 %}avril{% when 5 %}mai{% when 6 %}juin{% when 7 %}juillet{% when 8 %}août{% when 9 %}septembre{% when 10 %}octobre{% when 11 %}novembre{% when 12 %}décembre{% endcase %} {{ page.date | date: "%Y" }}{% if page.lecture %} · {{ page.lecture }} de lecture{% endif %}</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <article class="article">
+      {% if page.image %}<img class="article-img" src="{{ page.image }}" alt="">{% endif %}
+      {{ content }}
+      <aside class="cta-box">
+        <h3>Un projet d'importation ?</h3>
+        <p>CADIOR TRANSIT s'occupe de l'achat en Turquie, du transport et du dédouanement jusqu'à Dakar. Devis gratuit sous 24 h.</p>
+        <a class="btn" href="https://wa.me/{{ c.whatsapp }}" target="_blank" rel="noopener">Demander un devis sur WhatsApp</a>
+      </aside>
+      {% if page.sources.size > 0 %}<div class="sources"><h2>Sources</h2><ul>{% for s in page.sources %}<li><a href="{{ s.url }}" target="_blank" rel="noopener">{{ s.titre }}</a></li>{% endfor %}</ul></div>{% endif %}
+    </article>
+  </div>
+</section>
+
+<section class="process-band">
+  <div class="wrap">
+    <div class="sec-head"><div><p class="eyebrow">À lire aussi</p><h2>Autres articles</h2></div></div>
+    <div class="links3">
+      {% assign others = site.articles | sort: "date" | reverse %}{% assign n = 0 %}
+      {% for o in others %}{% if o.url != page.url and n < 3 %}{% assign n = n | plus: 1 %}
+      <a class="link-card" href="{{ o.url }}"><p class="prod-brand">{{ o.categorie }}</p><h3>{{ o.title }}</h3><span>Lire l'article →</span></a>
+      {% endif %}{% endfor %}
+    </div>
+  </div>
+</section>

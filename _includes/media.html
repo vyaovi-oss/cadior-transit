@@ -1,0 +1,14 @@
+{% assign m = include.m %}{% assign yt = m.youtube | strip %}
+<figure class="{{ include.cls }}">
+{%- if yt != "" -%}
+  {%- assign vid = yt | split: "v=" | last | split: "&" | first | split: "youtu.be/" | last | split: "?" | first | split: "/shorts/" | last -%}
+  <div class="yt"><iframe src="https://www.youtube-nocookie.com/embed/{{ vid }}" title="{{ m.legende | escape }}" loading="lazy" allowfullscreen></iframe></div>
+  {%- if m.legende != "" and m.legende %}<figcaption class="cap-static">{{ m.legende }}</figcaption>{% endif -%}
+{%- elsif m.video and m.video != "" -%}
+  <video controls preload="none" playsinline{% if m.photo and m.photo != "" %} poster="{{ m.photo }}"{% endif %}><source src="{{ m.video }}" type="video/mp4"></video>
+  {%- if m.legende and m.legende != "" %}<figcaption class="cap-static">{{ m.legende }}</figcaption>{% endif -%}
+{%- else -%}
+  <img src="{{ m.photo }}" alt="{{ m.legende | escape }}" loading="lazy">
+  {%- if m.legende and m.legende != "" %}<figcaption>{{ m.legende }}</figcaption>{% endif -%}
+{%- endif %}
+</figure>

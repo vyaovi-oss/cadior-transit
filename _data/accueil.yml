@@ -1,0 +1,92 @@
+surtitre: Transitaire · Dakar · Istanbul
+titre_debut: Vos marchandises,
+titre_orange: du quai
+titre_fin: à la porte.
+texte: 'CADIOR TRANSIT gère vos importations et exportations de bout en bout : dédouanement, fret maritime, aérien et routier, entreposage et commerce international. Un seul interlocuteur pour toute la chaîne.'
+departements_titre: Six pôles, une seule chaîne
+departements_texte: Chaque département a ses spécialistes. Ensemble, ils couvrent tout le parcours de votre marchandise, de l'achat chez le fournisseur jusqu'à la livraison finale.
+departements:
+- titre: Commerce
+  code: DEP-01 · COM
+  texte: Import-export et négoce international pour particuliers, commerçants et entreprises.
+  points:
+  - Recherche de fournisseurs (Chine, Turquie, Dubaï, Europe)
+  - Achat pour compte et négociation
+  - Contrôle qualité avant expédition
+  - Groupage de petites commandes
+- titre: Transit & Dédouanement
+  code: DEP-02 · DOU
+  texte: Formalités douanières complètes à l'import comme à l'export.
+  points:
+  - Déclaration en douane et classement tarifaire (code SH)
+  - Calcul des droits et taxes
+  - Enlèvement au port et à l'aéroport
+  - Régimes suspensifs et transit vers les pays voisins
+- titre: Fret maritime
+  code: DEP-03 · MAR
+  texte: Conteneurs complets et groupage, au départ et à destination de Dakar.
+  points:
+  - 'FCL : conteneurs 20'', 40'' et 40'' HC'
+  - 'LCL : groupage dès 1 m³'
+  - Conteneurs frigorifiques (reefer)
+  - Véhicules et engins (Ro-Ro)
+- titre: Fret aérien
+  code: DEP-04 · AIR
+  texte: Pour les envois urgents, légers ou de grande valeur.
+  points:
+  - Express et fret classique
+  - Colis, échantillons et pièces détachées
+  - Produits pharmaceutiques et périssables
+  - Réception à l'aéroport AIBD
+- titre: Transport routier
+  code: DEP-05 · ROU
+  texte: Livraison nationale et corridors vers la sous-région.
+  points:
+  - Livraison porte-à-porte au Sénégal
+  - Corridors Dakar–Bamako et Dakar–Banjul
+  - Plateaux, porte-conteneurs, camions bâchés
+  - Convois exceptionnels
+- titre: Entreposage & Distribution
+  code: DEP-06 · ENT
+  texte: Stockage sécurisé et préparation de commandes.
+  points:
+  - Entrepôt sous douane et entrepôt libre
+  - Dépotage et empotage de conteneurs
+  - Gestion des stocks et inventaires
+  - Emballage, étiquetage, distribution
+etapes:
+- titre: Demande de devis
+  texte: Vous décrivez la marchandise, le poids, le volume et la destination.
+- titre: Offre sous 24 h
+  texte: 'Prix détaillé : fret, frais portuaires, droits estimés et livraison.'
+- titre: Enlèvement
+  texte: Récupération chez le fournisseur, empotage et réservation du transport.
+- titre: Dédouanement
+  texte: Déclaration, paiement des droits et mainlevée à l'arrivée.
+- titre: Livraison
+  texte: Transport jusqu'à votre adresse, avec bon de livraison signé.
+lignes:
+- origine: Guangzhou, Chine
+  code: CNCAN
+  mode: MER
+  delai: 35 à 45 jours
+- origine: Istanbul, Turquie
+  code: TRIST
+  mode: MER
+  delai: 18 à 25 jours
+- origine: Dubaï, Émirats
+  code: AEJEA
+  mode: MER
+  delai: 25 à 35 jours
+- origine: Anvers, Belgique
+  code: BEANR
+  mode: MER
+  delai: 10 à 14 jours
+- origine: Paris CDG, France
+  code: CDG
+  mode: AIR
+  delai: 2 à 4 jours
+- origine: Dakar → Bamako, Mali
+  code: SNDKR→MLBKO
+  mode: ROUTE
+  delai: 4 à 7 jours

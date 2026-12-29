@@ -1,0 +1,18 @@
+title: CADIOR TRANSIT
+description: Transitaire à Dakar et Istanbul.
+url: https://cadiortransit.com
+lang: fr
+markdown: kramdown
+collections:
+  articles:
+    output: true
+    permalink: /actualites/:name/
+defaults:
+  - scope:
+      type: articles
+    values:
+      layout: article
+      nav: /actualites
+exclude:
+  - .pages.yml
+  - README.md

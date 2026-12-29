@@ -1,0 +1,93 @@
+- nom: Concentré de tomate
+  marque: Sultan
+  rayon: Alimentaire
+  photo: /media/prod-tomate-sultan.jpg
+  details:
+  - Boîtes conditionnées en lots sous film
+  - Stock disponible, prêt à l'expédition
+- nom: Concentré de tomate
+  marque: Burcu
+  rayon: Alimentaire
+  photo: /media/prod-tomate-burcu.jpg
+  details:
+  - Boîte de 830 g
+  - Brix minimum 28 %
+- nom: Concentré de tomate
+  marque: Zer
+  rayon: Alimentaire
+  photo: /media/prod-tomate-zer.jpg
+  details:
+  - Brix minimum 28 %
+  - Sans sel ajouté
+- nom: Améliorant de panification Partner 500
+  marque: Ataer
+  rayon: Alimentaire
+  photo: /media/prod-partner500.jpg
+  details:
+  - Additif pour la fabrication du pain
+  - Livré en cartons
+- nom: Liquide vaisselle gel vert
+  marque: Moon
+  rayon: Entretien
+  photo: /media/prod-moon.jpg
+  details:
+  - Fût de 35 kg
+  - Format professionnel
+- nom: Lessive en poudre Aqua Pudra
+  marque: Ariel Professional
+  rayon: Entretien
+  photo: /media/prod-ariel.jpg
+  details:
+  - Sac de 10 kg
+  - 67 lavages
+- nom: Lessive Wekhal lavage blanc
+  marque: New Biolux
+  rayon: Entretien
+  photo: /media/prod-biolux-wekhal.jpg
+  details:
+  - Sac de 10 kg
+  - Machine et lavage à la main
+  - Eau chaude ou froide
+- nom: Lessive en poudre très moussante
+  marque: New Biolux Ultra
+  rayon: Entretien
+  photo: /media/prod-biolux-20kg.jpg
+  details:
+  - Sac de 20 kg
+  - Pour machines industrielles et automatiques
+  - Sans prélavage
+- nom: Liquide vaisselle gel transparent citron
+  marque: New Biolux
+  rayon: Entretien
+  photo: /media/prod-biolux-gel.jpg
+  details:
+  - Fût de 35 kg
+  - Parfum citron
+- nom: Seau de ménage avec essoreur
+  marque: Classic Temizlik Seti
+  rayon: Entretien
+  photo: /media/prod-seaux.jpg
+  details:
+  - Contenance 14 litres
+  - Rouge, bleu, noir ou gris
+- nom: Tapis
+  marque: Lots de tapis
+  rayon: Maison
+  photo: /media/prod-tapis.jpg
+  details:
+  - Tapis cerclés en balles
+  - Tailles et motifs variés
+- nom: Salon modulable bouclette
+  marque: Mobilier de salon
+  rayon: Maison
+  photo: /media/prod-salon-1.jpg
+  details:
+  - Canapés, fauteuils et pouf
+  - Sur catalogue, plusieurs coloris
+- nom: Salon prestige crème et doré
+  marque: Mobilier de salon
+  rayon: Maison
+  photo: /media/prod-salon-2.jpg
+  details:
+  - Canapés, fauteuils, table et meuble TV
+  - Sur catalogue
