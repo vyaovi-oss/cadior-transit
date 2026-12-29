@@ -1,0 +1,128 @@
+media:
+  input: media
+  output: /media
+
+content:
+  - name: accueil
+    label: Page d'accueil
+    type: file
+    path: _data/accueil.yml
+    fields:
+      - { name: surtitre, label: Petit texte au-dessus du titre, type: string }
+      - { name: titre_debut, label: Titre (début), type: string }
+      - { name: titre_orange, label: Titre (mots en orange), type: string }
+      - { name: titre_fin, label: Titre (fin), type: string }
+      - { name: texte, label: Texte de présentation, type: text }
+      - { name: departements_titre, label: Départements - titre, type: string }
+      - { name: departements_texte, label: Départements - texte, type: text }
+      - name: departements
+        label: Départements
+        type: object
+        list: true
+        fields:
+          - { name: titre, label: Nom du département, type: string }
+          - { name: code, label: Code (ex. DEP-01 · COM), type: string }
+          - { name: texte, label: Description, type: text }
+          - { name: points, label: Services, type: string, list: true }
+      - name: etapes
+        label: Étapes de la méthode
+        type: object
+        list: true
+        fields:
+          - { name: titre, label: Titre, type: string }
+          - { name: texte, label: Texte, type: text }
+      - name: lignes
+        label: Principales lignes
+        type: object
+        list: true
+        fields:
+          - { name: origine, label: Origine, type: string }
+          - { name: code, label: Code port ou aéroport, type: string }
+          - name: mode
+            label: Mode
+            type: select
+            options:
+              values: [MER, AIR, ROUTE]
+          - { name: delai, label: Délai indicatif, type: string }
+
+  - name: produits
+    label: Produits (Cadior Commerce)
+    type: file
+    path: _data/produits.yml
+    list: true
+    fields:
+      - { name: nom, label: Nom du produit, type: string, required: true }
+      - { name: marque, label: Marque, type: string }
+      - name: rayon
+        label: Rayon
+        type: select
+        options:
+          values: [Alimentaire, Entretien, Maison, Cosmétique, Matériaux, Autre]
+      - { name: photo, label: Photo, type: image }
+      - { name: details, label: Détails (format et poids), type: string, list: true }
+
+  - name: commerce_medias
+    label: Vidéos et photos de chargement (Commerce)
+    type: file
+    path: _data/commerce_medias.yml
+    list: true
+    fields:
+      - { name: legende, label: Légende, type: string }
+      - { name: photo, label: Photo ou aperçu de la vidéo, type: image }
+      - { name: video, label: Vidéo courte (moins de 25 Mo), type: file }
+      - { name: youtube, label: Ou lien YouTube, type: string }
+
+  - name: partenaires
+    label: Partenaires
+    type: file
+    path: _data/partenaires.yml
+    list: true
+    fields:
+      - { name: legende, label: Légende, type: string }
+      - { name: photo, label: Photo ou aperçu de la vidéo, type: image }
+      - { name: video, label: Vidéo courte (moins de 25 Mo), type: file }
+      - { name: youtube, label: Ou lien YouTube, type: string }
+
+  - name: galerie
+    label: Galerie
+    type: file
+    path: _data/galerie.yml
+    list: true
+    fields:
+      - { name: legende, label: Légende, type: string }
+      - { name: photo, label: Photo ou aperçu de la vidéo, type: image }
+      - { name: video, label: Vidéo courte (moins de 25 Mo), type: file }
+      - { name: youtube, label: Ou lien YouTube, type: string }
+
+  - name: articles
+    label: Articles (Actualités)
+    type: collection
+    path: _articles
+    fields:
+      - { name: title, label: Titre, type: string, required: true }
+      - { name: description, label: Résumé (pour Google), type: text }
+      - { name: categorie, label: Catégorie, type: string }
+      - { name: lecture, label: Temps de lecture (ex. 5 min), type: string }
+      - { name: date, label: Date, type: date }
+      - { name: image, label: Image (facultatif), type: image }
+      - name: sources
+        label: Sources
+        type: object
+        list: true
+        fields:
+          - { name: titre, label: Titre, type: string }
+          - { name: url, label: Lien, type: string }
+      - { name: body, label: Texte de l'article, type: rich-text }
+
+  - name: coordonnees
+    label: Coordonnées
+    type: file
+    path: _data/coordonnees.yml
+    fields:
+      - { name: whatsapp, label: Numéro WhatsApp (chiffres seulement avec 221), type: string }
+      - { name: whatsapp_affiche, label: Numéro WhatsApp affiché, type: string }
+      - { name: telephones_senegal, label: Téléphones Sénégal, type: string, list: true }
+      - { name: telephones_turquie, label: Téléphones Turquie, type: string, list: true }
+      - { name: emails, label: E-mails, type: string, list: true }
+      - { name: bureau_dakar, label: Adresse du bureau de Dakar, type: text }
+      - { name: bureau_istanbul, label: Adresse du bureau d'Istanbul, type: text }
