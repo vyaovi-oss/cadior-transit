@@ -1,17 +1,16 @@
-whatsapp: '221774724608'
+whatsapp: "221774724608"
 whatsapp_affiche: +221 77 472 46 08
 telephones_senegal:
-- +221 77 472 46 08
-- +221 77 417 92 70
+  - +221 77 472 46 08
+  - +221 77 417 92 70
 telephones_turquie:
-- +90 535 560 85 71
-- +90 506 330 73 52
+  - +90 535 560 85 71
+  - +90 506 330 73 52
 emails:
-- contact@cadiortransit.com
-- Alioubambadiop@gmail.com
-bureau_dakar: 27 rue Raffenel, Dakar, Sénégal
-bureau_istanbul: 'Saraç İshak Mah. Mabeyinci Yokuşu Sk.
-
+  - contact@cadiortransit.com
+  - Alioubambadiop@gmail.com
+bureau_dakar: 27 rue Raffenel, Dakar, Sénégal  10000
+bureau_istanbul: |-
+  Saraç İshak Mah. Mabeyinci Yokuşu Sk.
   Hasan Şerifbey İş Hanı No:25/5
-
-  Fatih / İstanbul, Turquie'
+  Fatih / İstanbul, Turquie
