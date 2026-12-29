@@ -1,24 +1,18 @@
 - legende: Chargement de concentré de tomate dans un conteneur
-  video: /media/video-chargement.mp4
   photo: /media/poster-chargement.jpg
-  youtube: ''
+  video: /media/video-chargement.mp4
 - legende: Contrôle qualité de la farine en laboratoire
-  video: /media/video-laboratoire.mp4
   photo: /media/poster-laboratoire.jpg
-  youtube: ''
+  video: /media/video-laboratoire.mp4
 - legende: Conteneur en cours de chargement
   photo: /media/charge-partner500.jpg
-  video: ''
-  youtube: ''
 - legende: Production de la lessive Biolux Wekhal
-  video: /media/video-production-biolux.mp4
   photo: /media/poster-production-biolux.jpg
-  youtube: ''
+  video: /media/video-production-biolux.mp4
 - legende: Stock de concentré de tomate Burcu
-  video: /media/video-stock-tomate.mp4
   photo: /media/poster-stock-tomate.jpg
-  youtube: ''
+  video: /media/video-stock-tomate.mp4
 - legende: Conteneur de tapis prêt au départ
   photo: /media/charge-tapis.jpg
-  video: ''
-  youtube: ''
+- legende: "chargement de produits "
+  video: /media/VIDEO-2026-12-29-22-25-12.mp4
