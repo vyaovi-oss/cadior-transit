@@ -5,7 +5,11 @@
   <div class="yt"><iframe src="https://www.youtube-nocookie.com/embed/{{ vid }}" title="{{ m.legende | escape }}" loading="lazy" allowfullscreen></iframe></div>
   {%- if m.legende != "" and m.legende %}<figcaption class="cap-static">{{ m.legende }}</figcaption>{% endif -%}
 {%- elsif m.video and m.video != "" -%}
-  <video controls preload="none" playsinline{% if m.photo and m.photo != "" %} poster="{{ m.photo }}"{% endif %}><source src="{{ m.video }}" type="video/mp4"></video>
+  {%- if m.photo and m.photo != "" -%}
+  <video controls preload="none" playsinline poster="{{ m.photo }}"><source src="{{ m.video }}" type="video/mp4"></video>
+  {%- else -%}
+  <video controls preload="metadata" playsinline><source src="{{ m.video }}#t=0.5" type="video/mp4"></video>
+  {%- endif -%}
   {%- if m.legende and m.legende != "" %}<figcaption class="cap-static">{{ m.legende }}</figcaption>{% endif -%}
 {%- else -%}
   <img src="{{ m.photo }}" alt="{{ m.legende | escape }}" loading="lazy">
